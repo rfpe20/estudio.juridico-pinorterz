@@ -1,262 +1,475 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Estudio Jurídico Pinorterz. Asesoría y servicios jurídicos en Ecuador.">
-  <title>Estudio Jurídico Pinorterz</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Estudio Jurídico Pinorterz. Asesoría jurídica y empresarial en Ecuador.">
+<title>Estudio Jurídico Pinorterz</title>
 
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
-    body {
-      font-family: Arial, sans-serif;
-      color: #172438;
-      background: #ffffff;
-    }
+<style>
+:root {
+  --navy: #101e32;
+  --navy2: #192d47;
+  --gold: #c5a66b;
+  --white: #fff;
+  --light: #f5f4f1;
+  --text: #354052;
+}
 
-    header {
-      background: #101f35;
-      color: white;
-      padding: 22px 8%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 18px;
-    }
+* { margin:0; padding:0; box-sizing:border-box; }
 
-    .logo {
-      color: #d3b477;
-      font-size: 25px;
-      font-weight: bold;
-      letter-spacing: 3px;
-    }
+html { scroll-behavior:smooth; }
 
-    nav a {
-      color: white;
-      text-decoration: none;
-      margin-left: 20px;
-      font-size: 14px;
-    }
+body {
+  font-family:'Montserrat',sans-serif;
+  color:var(--text);
+  background:white;
+}
 
-    .portada {
-      background: linear-gradient(120deg, #101f35, #203b5b);
-      color: white;
-      min-height: 470px;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center;
-      text-align: center;
-      padding: 70px 20px;
-    }
+header {
+  background:var(--navy);
+  padding:18px 7%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  position:sticky;
+  top:0;
+  z-index:100;
+  border-bottom:1px solid rgba(197,166,107,.35);
+}
 
-    .portada .linea {
-      width: 65px;
-      height: 3px;
-      background: #d3b477;
-      margin-bottom: 28px;
-    }
+.logo { color:var(--gold); }
+.logo strong {
+  display:block;
+  font-family:'Cormorant Garamond',serif;
+  font-size:32px;
+  letter-spacing:4px;
+}
+.logo small {
+  font-size:9px;
+  letter-spacing:3px;
+  color:white;
+}
 
-    .portada h1 {
-      font-size: clamp(34px, 6vw, 57px);
-      margin-bottom: 20px;
-    }
+nav { display:flex; gap:27px; }
+nav a {
+  color:white;
+  text-decoration:none;
+  font-size:11px;
+  text-transform:uppercase;
+  letter-spacing:1px;
+}
+nav a:hover { color:var(--gold); }
 
-    .portada h2 {
-      color: #d3b477;
-      font-size: 18px;
-      font-weight: normal;
-      letter-spacing: 4px;
-      margin-bottom: 24px;
-    }
+.hero {
+  min-height:610px;
+  background:
+    linear-gradient(90deg,rgba(10,24,43,.94),rgba(10,24,43,.48)),
+    url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=2000&q=85') center/cover;
+  display:flex;
+  align-items:center;
+  padding:80px 10%;
+  color:white;
+}
 
-    .portada p {
-      max-width: 650px;
-      line-height: 1.8;
-      color: #e0e6ed;
-    }
+.hero-content { max-width:720px; }
 
-    .boton {
-      display: inline-block;
-      margin-top: 30px;
-      background: #c6a66b;
-      color: #101f35;
-      padding: 15px 27px;
-      text-decoration: none;
-      font-weight: bold;
-      border-radius: 3px;
-    }
+.eyebrow {
+  color:var(--gold);
+  letter-spacing:4px;
+  font-size:12px;
+  margin-bottom:22px;
+  text-transform:uppercase;
+}
 
-    section {
-      padding: 75px 9%;
-      text-align: center;
-    }
+.hero h1 {
+  font-family:'Cormorant Garamond',serif;
+  font-size:clamp(48px,7vw,78px);
+  line-height:1.05;
+  font-weight:600;
+  margin-bottom:24px;
+}
 
-    section h2 {
-      color: #101f35;
-      font-size: 30px;
-      margin-bottom: 20px;
-    }
+.hero h1 span { color:var(--gold); }
 
-    .subrayado {
-      width: 55px;
-      height: 3px;
-      background: #c6a66b;
-      margin: 0 auto 30px;
-    }
+.hero p {
+  max-width:580px;
+  line-height:1.9;
+  font-size:14px;
+  color:#e4e8ed;
+}
 
-    section p {
-      line-height: 1.9;
-      max-width: 760px;
-      margin: auto;
-      color: #596579;
-    }
+.btn {
+  display:inline-block;
+  background:var(--gold);
+  color:var(--navy);
+  padding:16px 28px;
+  text-decoration:none;
+  font-size:11px;
+  font-weight:700;
+  letter-spacing:1px;
+  text-transform:uppercase;
+  margin-top:30px;
+  transition:.3s;
+}
+.btn:hover { background:white; }
 
-    .servicios {
-      background: #f5f6f8;
-    }
+.section {
+  padding:90px 9%;
+  text-align:center;
+}
 
-    .tarjetas {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 22px;
-      margin-top: 40px;
-    }
+.section-title {
+  font-family:'Cormorant Garamond',serif;
+  font-size:45px;
+  color:var(--navy);
+  margin-bottom:15px;
+}
 
-    .tarjeta {
-      background: white;
-      padding: 35px 22px;
-      border-bottom: 3px solid #c6a66b;
-      box-shadow: 0 4px 15px rgba(0,0,0,0.05);
-    }
+.gold-line {
+  width:65px;
+  height:3px;
+  background:var(--gold);
+  margin:0 auto 25px;
+}
 
-    .tarjeta h3 {
-      color: #172c47;
-      margin-bottom: 15px;
-    }
+.intro {
+  max-width:750px;
+  margin:auto;
+  font-size:14px;
+  line-height:2;
+  color:#687385;
+}
 
-    .contacto {
-      background: #101f35;
-      color: white;
-    }
+.about {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  align-items:center;
+  gap:55px;
+  text-align:left;
+  background:var(--light);
+}
 
-    .contacto h2 {
-      color: white;
-    }
+.about img {
+  width:100%;
+  height:390px;
+  object-fit:cover;
+}
 
-    .contacto p {
-      color: #dce3ec;
-    }
+.about h2 {
+  font-family:'Cormorant Garamond',serif;
+  color:var(--navy);
+  font-size:43px;
+  margin-bottom:20px;
+}
 
-    footer {
-      background: #0b1728;
-      color: #cbd2dc;
-      text-align: center;
-      padding: 24px;
-      font-size: 13px;
-    }
+.about p {
+  font-size:14px;
+  line-height:2;
+  color:#667184;
+}
 
-    @media (max-width: 600px) {
-      header {
-        justify-content: center;
-        text-align: center;
-      }
+.services { background:white; }
 
-      nav a {
-        margin: 0 8px;
-      }
-    }
-  </style>
+.cards {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:28px;
+  margin-top:50px;
+  text-align:left;
+}
+
+.card {
+  background:white;
+  border:1px solid #e9e7e2;
+  transition:.3s;
+}
+
+.card:hover {
+  transform:translateY(-5px);
+  box-shadow:0 15px 35px rgba(16,30,50,.12);
+}
+
+.card img {
+  width:100%;
+  height:230px;
+  object-fit:cover;
+}
+
+.card-content { padding:27px; }
+
+.card h3 {
+  font-family:'Cormorant Garamond',serif;
+  font-size:27px;
+  color:var(--navy);
+  margin-bottom:12px;
+}
+
+.card p {
+  font-size:13px;
+  line-height:1.9;
+  color:#687385;
+}
+
+.banner {
+  background:var(--navy);
+  color:white;
+  padding:75px 10%;
+  text-align:center;
+}
+
+.banner h2 {
+  font-family:'Cormorant Garamond',serif;
+  font-size:42px;
+  margin-bottom:20px;
+}
+
+.banner p {
+  color:#d7dce4;
+  line-height:1.9;
+  font-size:14px;
+}
+
+.contact {
+  background:var(--light);
+}
+
+.contact-grid {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:25px;
+  max-width:750px;
+  margin:40px auto 0;
+}
+
+.contact-item {
+  background:white;
+  padding:35px 20px;
+  border-bottom:3px solid var(--gold);
+}
+
+.contact-item h3 {
+  color:var(--navy);
+  font-family:'Cormorant Garamond',serif;
+  font-size:25px;
+  margin-bottom:15px;
+}
+
+.contact-item a {
+  display:block;
+  color:var(--navy);
+  font-size:19px;
+  font-weight:600;
+  text-decoration:none;
+  margin-bottom:10px;
+}
+
+.contact-item .btn {
+  font-size:10px;
+  margin-top:12px;
+}
+
+footer {
+  background:#091524;
+  color:#d4d9e0;
+  text-align:center;
+  padding:40px 20px;
+  font-size:11px;
+  line-height:2;
+}
+
+footer strong {
+  display:block;
+  color:var(--gold);
+  font-family:'Cormorant Garamond',serif;
+  font-size:29px;
+  letter-spacing:3px;
+}
+
+.whatsapp {
+  position:fixed;
+  bottom:22px;
+  right:22px;
+  z-index:99;
+  background:#20bd66;
+  color:white;
+  border-radius:40px;
+  padding:15px 20px;
+  text-decoration:none;
+  font-size:12px;
+  font-weight:700;
+  box-shadow:0 5px 20px #0003;
+}
+
+@media(max-width:750px) {
+  header {
+    flex-direction:column;
+    gap:17px;
+  }
+  nav {
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:15px;
+  }
+  .hero { min-height:540px; padding:65px 8%; }
+  .about { grid-template-columns:1fr; gap:30px; }
+  .about img { height:270px; }
+  .cards { grid-template-columns:1fr; }
+  .contact-grid { grid-template-columns:1fr; }
+  .section { padding:65px 7%; }
+  .section-title { font-size:37px; }
+}
+</style>
 </head>
 
 <body>
 
-  <header>
-    <div class="logo">PINORTERZ</div>
+<header>
+  <div class="logo">
+    <strong>PINORTERZ</strong>
+    <small>ESTUDIO JURÍDICO</small>
+  </div>
 
-    <nav>
-      <a href="#inicio">Inicio</a>
-      <a href="#nosotros">Nosotros</a>
-      <a href="#servicios">Servicios</a>
-      <a href="#contacto">Contacto</a>
-    </nav>
-  </header>
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#nosotros">Nosotros</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+</header>
 
-  <main>
-    <div class="portada" id="inicio">
-      <div class="linea"></div>
-      <h1>ESTUDIO JURÍDICO</h1>
-      <h2>PINORTERZ</h2>
-      <p>
-        Compromiso, profesionalismo y confianza.
-        Soluciones jurídicas orientadas a proteger
-        sus derechos e intereses.
-      </p>
-      <a class="boton" href="#contacto">Contáctenos</a>
+<main>
+
+<section class="hero" id="inicio">
+  <div class="hero-content">
+    <div class="eyebrow">Estudio Jurídico · Ecuador</div>
+    <h1>Seguridad jurídica.<br><span>Confianza y respaldo.</span></h1>
+    <p>
+      Brindamos asesoría y soluciones jurídicas con
+      responsabilidad, profesionalismo y compromiso,
+      orientadas a proteger sus derechos e intereses.
+    </p>
+    <a class="btn" href="#servicios">Conozca nuestros servicios</a>
+  </div>
+</section>
+
+<section class="section about" id="nosotros">
+  <img
+    src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1100&q=85"
+    alt="Interior de oficina moderna y elegante">
+
+  <div>
+    <div class="eyebrow">Nuestra firma</div>
+    <h2>Estudio Jurídico Pinorterz</h2>
+    <div class="gold-line" style="margin-left:0"></div>
+    <p>
+      Somos un estudio jurídico orientado a brindar
+      asesoría y acompañamiento legal a personas,
+      emprendedores y empresas.
+      <br><br>
+      Trabajamos con ética, dedicación y atención
+      personalizada, buscando soluciones jurídicas
+      responsables y eficientes.
+    </p>
+  </div>
+</section>
+
+<section class="section services" id="servicios">
+  <div class="eyebrow">Lo que hacemos</div>
+  <h2 class="section-title">Nuestros servicios</h2>
+  <div class="gold-line"></div>
+  <p class="intro">
+    Asesoría jurídica y acompañamiento profesional
+    en distintas áreas del derecho.
+  </p>
+
+  <div class="cards">
+
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=80" alt="Arquitectura de edificios">
+      <div class="card-content">
+        <h3>Derecho Corporativo y Societario</h3>
+        <p>Constitución, organización y asesoría jurídica para compañías y sociedades.</p>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=900&q=80" alt="Biblioteca jurídica">
+      <div class="card-content">
+        <h3>Derecho Notarial</h3>
+        <p>Asesoramiento y acompañamiento en trámites y actos notariales.</p>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=900&q=80" alt="Documentos y escritorio">
+      <div class="card-content">
+        <h3>Derecho Civil</h3>
+        <p>Orientación jurídica en contratos, obligaciones y asuntos civiles.</p>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=900&q=80" alt="Oficina empresarial">
+      <div class="card-content">
+        <h3>Asesoría Empresarial</h3>
+        <p>Acompañamiento legal para negocios, emprendimientos y empresas.</p>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<section class="banner">
+  <div class="eyebrow">Nuestro compromiso</div>
+  <h2>Sus intereses merecen respaldo jurídico.</h2>
+  <p>
+    Profesionalismo, responsabilidad y confianza
+    en cada asesoría.
+  </p>
+  <a class="btn" href="#contacto">Solicitar información</a>
+</section>
+
+<section class="section contact" id="contacto">
+  <div class="eyebrow">Estamos para atenderle</div>
+  <h2 class="section-title">Contáctenos</h2>
+  <div class="gold-line"></div>
+  <p class="intro">
+    Comuníquese con nuestro estudio jurídico
+    para obtener información sobre nuestros servicios.
+  </p>
+
+  <div class="contact-grid">
+
+    <div class="contact-item">
+      <h3>Contacto 1</h3>
+      <a href="tel:+593990821189">0990821189</a>
+      <a class="btn" href="https://wa.me/593990821189">Escribir por WhatsApp</a>
     </div>
 
-    <section id="nosotros">
-      <h2>Sobre nosotros</h2>
-      <div class="subrayado"></div>
-      <p>
-        En Estudio Jurídico Pinorterz brindamos
-        asesoría y acompañamiento jurídico con
-        responsabilidad, ética y compromiso,
-        buscando soluciones eficientes para
-        nuestros clientes.
-      </p>
-    </section>
+    <div class="contact-item">
+      <h3>Contacto 2</h3>
+      <a href="tel:+593992003588">0992003588</a>
+      <a class="btn" href="https://wa.me/593992003588">Escribir por WhatsApp</a>
+    </div>
 
-    <section class="servicios" id="servicios">
-      <h2>Nuestros servicios</h2>
-      <div class="subrayado"></div>
+  </div>
+</section>
 
-      <div class="tarjetas">
-        <div class="tarjeta">
-          <h3>Derecho Corporativo</h3>
-          <p>Asesoría en constitución y organización de compañías.</p>
-        </div>
+</main>
 
-        <div class="tarjeta">
-          <h3>Derecho Notarial</h3>
-          <p>Asesoramiento y gestión de trámites notariales.</p>
-        </div>
+<footer>
+  <strong>PINORTERZ</strong>
+  ESTUDIO JURÍDICO
+  <p>Asesoría jurídica profesional · Ecuador</p>
+  <p>© 2026 Estudio Jurídico Pinorterz. Todos los derechos reservados.</p>
+</footer>
 
-        <div class="tarjeta">
-          <h3>Derecho Civil</h3>
-          <p>Asesoría jurídica en asuntos y obligaciones civiles.</p>
-        </div>
-
-        <div class="tarjeta">
-          <h3>Asesoría Empresarial</h3>
-          <p>Acompañamiento jurídico para negocios y empresas.</p>
-        </div>
-      </div>
-    </section>
-
-    <section id="contacto" class="contacto">
-      <h2>Estamos para ayudarte</h2>
-      <div class="subrayado"></div>
-      <p>
-        Contáctanos para recibir información
-        sobre nuestros servicios jurídicos.
-      </p>
-      <a class="boton" href="https://wa.me/593000000000">
-        Contactar por WhatsApp
-      </a>
-    </section>
-  </main>
-
-  <footer>
-    © 2026 Estudio Jurídico Pinorterz.
-    Todos los derechos reservados.
-  </footer>
+<a class="whatsapp" href="https://wa.me/593990821189">
+  WhatsApp
+</a>
 
 </body>
 </html>
